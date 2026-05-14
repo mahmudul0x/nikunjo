@@ -30,22 +30,6 @@ const scenes = [
 ];
 
 export const Route = createFileRoute("/tour")({
-  head: () => ({
-    meta: [
-      { title: "Virtual Tour | Nikunjo Valley Mangrove Resort" },
-      {
-        name: "description",
-        content:
-          "Step inside Nikunjo Valley with a cinematic 360° virtual tour and ambient forest soundscape — explore the resort before you arrive.",
-      },
-      { property: "og:title", content: "Virtual Tour — Nikunjo Valley" },
-      {
-        property: "og:description",
-        content: "Cinematic 360° walkthrough of our Sundarban mangrove resort.",
-      },
-      { property: "og:image", content: heroAerial },
-    ],
-  }),
   component: TourPage,
 });
 

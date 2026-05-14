@@ -12,21 +12,6 @@ const searchSchema = z.object({
 
 export const Route = createFileRoute("/contact")({
   validateSearch: searchSchema,
-  head: () => ({
-    meta: [
-      { title: "Contact & Reservations | Nikunjo Valley" },
-      {
-        name: "description",
-        content:
-          "Reserve your stay at Nikunjo Valley. Real-time availability, transparent pricing, confirmation via WhatsApp.",
-      },
-      { property: "og:title", content: "Reserve Your Stay — Nikunjo Valley" },
-      {
-        property: "og:description",
-        content: "Begin the quiet journey. Live availability and instant confirmation.",
-      },
-    ],
-  }),
   component: ContactPage,
 });
 

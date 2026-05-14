@@ -15,18 +15,6 @@ export const Route = createFileRoute("/rooms/$slug")({
     if (!room) throw notFound();
     return room;
   },
-  head: ({ loaderData }) =>
-    loaderData
-      ? {
-          meta: [
-            { title: `${loaderData.name} | Nikunjo Valley` },
-            { name: "description", content: loaderData.description },
-            { property: "og:title", content: `${loaderData.name} — Nikunjo Valley` },
-            { property: "og:description", content: loaderData.tagline },
-            { property: "og:image", content: loaderData.hero },
-          ],
-        }
-      : {},
   component: RoomDetail,
   notFoundComponent: () => (
     <div className="min-h-screen flex items-center justify-center bg-cream text-mangrove">

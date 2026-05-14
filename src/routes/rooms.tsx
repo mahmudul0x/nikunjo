@@ -7,21 +7,6 @@ import { rooms } from "@/data/rooms";
 import { fmtBDT } from "@/lib/availability";
 
 export const Route = createFileRoute("/rooms")({
-  head: () => ({
-    meta: [
-      { title: "Villas & Rooms | Nikunjo Valley Mangrove Resort" },
-      {
-        name: "description",
-        content:
-          "Explore our handcrafted wooden villas — riverside cottages, honeymoon suites and family forest retreats on the edge of the Sundarbans.",
-      },
-      { property: "og:title", content: "Villas & Rooms — Nikunjo Valley" },
-      {
-        property: "og:description",
-        content: "Wooden villas built into the living forest, by the Sundarban river.",
-      },
-    ],
-  }),
   component: RoomsPage,
 });
 

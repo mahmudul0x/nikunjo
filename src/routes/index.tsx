@@ -14,19 +14,6 @@ import { rooms } from "@/data/rooms";
 import { fmtBDT } from "@/lib/availability";
 
 export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: "Luxury Mangrove Resort In Sundarban | Nikunjo Valley" },
-      {
-        name: "description",
-        content:
-          "Nikunjo Valley — a luxury eco mangrove resort on the edge of the Sundarbans. Wooden river-view villas, cinematic boat tours, riverside dining and quiet nature.",
-      },
-      { property: "og:title", content: "Nikunjo Valley — Mangrove Resort, Sundarban" },
-      { property: "og:description", content: "A haven of peace and beauty amidst secluded nature." },
-      { property: "og:type", content: "website" },
-    ],
-  }),
   component: Index,
 });
 

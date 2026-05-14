@@ -7,23 +7,6 @@ import { Services } from "@/components/site/Services";
 import heroAerial from "@/assets/hero-aerial.jpg";
 
 export const Route = createFileRoute("/services")({
-  head: () => ({
-    meta: [
-      { title: "Services & Experiences | Nikunjo Valley Mangrove Resort" },
-      {
-        name: "description",
-        content:
-          "Forest spa, naturalist boat safaris, sunrise yoga, lantern bonfires, private concierge and bespoke wedding & retreat planning at Nikunjo Valley.",
-      },
-      { property: "og:title", content: "Services & Experiences — Nikunjo Valley" },
-      {
-        property: "og:description",
-        content:
-          "Wellness, adventure and concierge services curated at the edge of the Sundarbans.",
-      },
-      { property: "og:image", content: heroAerial },
-    ],
-  }),
   component: ServicesPage,
 });
 
