@@ -98,7 +98,7 @@ export function Hero() {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 h-full flex flex-col items-center justify-center text-center pb-24 md:pb-28 px-6 lg:px-16 max-w-7xl mx-auto">
+      <div className="relative z-10 h-full flex flex-col items-center justify-center text-center pt-40 md:pt-56 pb-10 px-6 lg:px-16 max-w-7xl mx-auto">
         <AnimatePresence mode="wait">
           <motion.div
             key={i}
