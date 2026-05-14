@@ -34,10 +34,9 @@ export function Nav() {
           <img
             src={logo}
             alt="Nikunjo Valley · Mangrove Resort Sundarban"
-            className={`object-contain transition-all duration-500 drop-shadow-[0_2px_12px_rgba(0,0,0,0.35)] ${
+            className={`object-contain transition-all duration-500 brightness-0 invert ${
               scrolled ? "h-10 md:h-11" : "h-12 md:h-14"
             }`}
-            style={{ filter: "brightness(0) invert(0.96) sepia(0.18) saturate(0.6) hue-rotate(5deg)" }}
           />
         </Link>
 
